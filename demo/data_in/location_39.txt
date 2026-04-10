@@ -1,0 +1,13 @@
+Location ID: 39
+Location Name: Là_CAFE_Mậu_Thân
+Address: None
+
+Data LLM:
+{
+    "danh_sach_tu_tot": "['optimally designed', 'quiet space', 'full of hot trend drinks', 'fast', 'enthusiastic', 'exciting learning atmosphere', 'worth it', 'amenities', 'suitable', 'spacious', 'not too noisy', 'affordable', 'happily', 'enthusiastically', 'clean', 'suitable', 'cool', 'large capacity', 'Price ok', 'cute', 'patient', 'private', 'Good', 'ok', 'Love', 'atmosphere', 'grounds', 'suitable', 'suitable for studying and working', 'cool air conditioning', 'large capacity', 'large', 'meticulously', 'delicately', 'perfect', 'delicious', 'reasonable', 'suitable', 'beautiful', 'stable', 'cheap', 'nice', 'spacious', 'airy', 'cool', 'friendly', 'enthusiastic', 'spacious', 'cool', 'reasonable', 'cutely', 'politely']",
+    "danh_sach_tu_xau": "['a bit higher', 'not too special', 'does not have', 'insecure', 'hot', 'no shade', 'suffocated', 'strange', 'dirty', 'Unacceptably dirty', 'a bit bright', 'difficult', 'a pain in the armpit', 'crowded', 'scared', 'steep slope', 'noisy', 'shake the floor causing a loud noise', 'too small', 'hot', 'difficult', 'stuck', 'bad', 'hygiene', 'safety', 'ceramic', 'stuck', 'quickly', 'crock', 'hygiene inspections', 'too thick', 'not suitable for my taste', 'as sweet as tea', 'no one did it', 'luxurious', 'worse', 'dirty', 'no butt sprayer', 'steep slope', 'assassinate', 'very bad', 'a lot of dust', 'did not guide customers', 'not cold enough', \"light won't turn on\", 'no extra fan', 'super hot', 'takes a long time', 'not delicious', 'super bad', 'not cheap', 'unsafe', 'problems', 'not resolved', 'garbage is everywhere', 'bad', 'too bad', 'do not serve well', 'rotten', 'noisy', 'noisy', \"hasn't been repaired\", 'limited', 'not good', 'high', 'not cold enough', 'noisy', 'bad', 'bad', 'expensive', 'bad', 'boring', 'hot', 'small', 'dirty', 'terrible', 'weak', 'broken', 'cracked', 'dangerous', 'extremely noisy', 'headache', 'noisy', \"won't be able to concentrate\"]",
+    "GPT": {
+        "phan_tram_tot": "38.24",
+        "phan_tram_xau": "61.76"
+    }
+}

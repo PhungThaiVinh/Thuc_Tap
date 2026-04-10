@@ -1,0 +1,13 @@
+Location ID: 37
+Location Name: Nhà_Yên_-_Coffee_&_tea
+Address: Đ. A3, KHU DÂN CƯ ĐÔ THỊ MỚI HƯNG PHÚ, Cần Thơ, 94200
+
+Data LLM:
+{
+    "danh_sach_tu_tot": "['beautiful', 'delicious', 'handsome', 'spacious', 'airy', 'cool', 'nice', 'cool', 'quiet', 'delicious', 'green', 'airy', 'good', 'delicious', 'very good', 'delicious', 'convenient', 'handsome', 'Nice', 'Cute', 'delicious', 'Clean', 'Airy', 'Air-conditioned']",
+    "danh_sach_tu_xau": "['no dust', 'cold']",
+    "GPT": {
+        "phan_tram_tot": "92.31",
+        "phan_tram_xau": "7.69"
+    }
+}

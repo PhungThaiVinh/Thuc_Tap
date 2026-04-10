@@ -1,0 +1,124 @@
+[
+  {
+    "title": "Nhà Yên - Coffee & tea",
+    "address": "",
+    "link": "https://www.google.com/maps/place/Nh%C3%A0+Y%C3%AAn+-+Coffee+%26+tea/@10.0214053,105.7911425,17z/data=!3m1!4b1!4m6!3m5!1s0x31a0630e65f9fa43:0x12c4f22bf6539828!8m2!3d10.0214053!4d105.7911425!16s%2Fg%2F11lzh30sts?entry=ttu&g_ep=EgoyMDI1MDUxMy4xIKXMDSoASAFQAw%3D%3D",
+    "scraped_date": "2025-05-16",
+    "star": 4.9,
+    "reviews": [
+      {
+        "name": "Như Khanh Phạm Trần",
+        "review": "The shop is beautiful, the drinks are delicious, and the owner is very handsome",
+        "star": 5.0,
+        "date": "2025-02-16",
+        "ID_review": "9057c4c8_1"
+      },
+      {
+        "name": "Bao Nhi Nhan",
+        "review": "The space is spacious and airy, with car parking and a cold room.",
+        "star": 5.0,
+        "date": "2025-02-16",
+        "ID_review": "9057c4c8_2"
+      },
+      {
+        "name": "Elio Dương",
+        "review": "I mean it's cool but there's no dust, wow wow wow what a nice place to have poetry",
+        "star": 5.0,
+        "date": "2025-03-16",
+        "ID_review": "9057c4c8_3"
+      },
+      {
+        "name": "Phu Quang",
+        "review": "The outside space is cool and quiet.\nThere is a cold room.\nDelicious drinks",
+        "star": 5.0,
+        "date": "2025-02-16",
+        "ID_review": "9057c4c8_4"
+      },
+      {
+        "name": "Nguyễn Xuân Lộc",
+        "review": "The shop has lots of green trees, is airy and has especially good coffee",
+        "star": 5.0,
+        "date": "2025-02-16",
+        "ID_review": "9057c4c8_5"
+      },
+      {
+        "name": "Kha Nguyễn",
+        "review": "I just tried this shop and the tea is quite delicious",
+        "star": 5.0,
+        "date": "2025-02-16",
+        "ID_review": "9057c4c8_6"
+      },
+      {
+        "name": "Khánh Nguyễn Duy",
+        "review": "The restaurant is very good, delicious drinks, convenient parking, and the owner is also handsome",
+        "star": 5.0,
+        "date": "2025-02-16",
+        "ID_review": "9057c4c8_7"
+      },
+      {
+        "name": "Trọng Lễ",
+        "review": "Nice coffee shoppppp ❤️❤️",
+        "star": 5.0,
+        "date": "2025-02-16",
+        "ID_review": "9057c4c8_8"
+      },
+      {
+        "name": "Tri Lap Pham",
+        "review": "Cute shop, delicious drinks",
+        "star": 5.0,
+        "date": "2025-02-16",
+        "ID_review": "9057c4c8_9"
+      },
+      {
+        "name": "GA CON",
+        "review": "Clean. Airy. There are air-conditioned rooms.",
+        "star": 4.0,
+        "date": "2025-05-16",
+        "ID_review": "9057c4c8_10"
+      },
+      {
+        "name": "Anni S",
+        "review": "Delicious matcha ☺️",
+        "star": 5.0,
+        "date": "2025-05-12",
+        "ID_review": "9057c4c8_11"
+      },
+      {
+        "name": "Đinh Quốc Thiện",
+        "review": "",
+        "star": 5.0,
+        "date": "2025-03-16",
+        "ID_review": "9057c4c8_12"
+      },
+      {
+        "name": "Hung fc Nguyen",
+        "review": "",
+        "star": 5.0,
+        "date": "2025-03-16",
+        "ID_review": "9057c4c8_13"
+      },
+      {
+        "name": "Gia Huy Nguyễn Lữ",
+        "review": "",
+        "star": 5.0,
+        "date": "2025-02-16",
+        "ID_review": "9057c4c8_14"
+      },
+      {
+        "name": "Nhat Quy",
+        "review": "",
+        "star": 5.0,
+        "date": "2025-02-16",
+        "ID_review": "9057c4c8_15"
+      },
+      {
+        "name": "Như Quỳnh",
+        "review": "",
+        "star": 5.0,
+        "date": "2025-02-16",
+        "ID_review": "9057c4c8_16"
+      }
+    ],
+    "ID_place": "9057c4c8"
+  }
+]

@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /login
+Disallow: /register
+Disallow: /dashboard
+Allow: /
+
+# Khai báo sitemap
+Sitemap: https://your-domain.com/sitemap.xml
